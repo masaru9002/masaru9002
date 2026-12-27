@@ -1,5 +1,5 @@
-<h1 align="center">Hii, I'm Masaru! (⌒▽⌒)☆</h1>
-<h3 align="center">Illustrator, UI/UX, web developer and helpless gacha game addict</h3>
+<h1 align="center">Hi, I'm Masaru!</h1>
+<h3 align="center">Illustrator, UI/UX, web developer and casual gamer</h3>
 
 I play Mahjong Soul a lot and would like to play with you too
 
